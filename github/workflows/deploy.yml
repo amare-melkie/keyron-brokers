@@ -22,7 +22,7 @@ jobs:
 
       - name: Build Flutter Web
         # IMPORTANT: Replace 'your-repo-name' with your actual GitHub repository name
-        run: flutter build web --release --base-href /your-repo-name/
+        run: flutter build web --release --base-href /keyron-brokers/
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
